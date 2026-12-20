@@ -21,6 +21,7 @@
 - [SLidesGPT: 制作PPT利器](https://slidesgpt.com/)
 - [ChatPaper: 科研工作者读论文的福利](https://github.com/kaixindelele/ChatPaper)
 - [ResearchGPT: 科研工作者的福音](https://github.com/mukulpatnaik/researchgpt) Demo(https://www.dara.chat)
+- [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 ### 音视频工具
 -  [🤖 BibiGPT · 音视频内容一键总结](https://github.com/JimmyLv/BibiGPT)
 
